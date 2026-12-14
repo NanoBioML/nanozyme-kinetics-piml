@@ -1,140 +1,61 @@
-# Nanozyme Kinetics — Physics-Motivated ML
+# Nanozyme Kinetics — Physics-Motivated Multi-Output ML
 
-Companion repository for the manuscript **“Physics-Motivated Multi-Output Machine Learning for Nanozyme Kinetics: Predictive Utility and Limits of Cross-Publication Transfer.”**
+Companion repository for **“Physics-motivated multioutput machine learning for nanozyme kinetics: predictive utility and limits of cross-publication transfer”** (Beilstein Journal of Nanotechnology; accepted in principle 1 December 2026).
 
-This project studies how far machine learning can go on a **small, heterogeneous, literature-derived nanozyme kinetic dataset**, and where apparent predictive performance breaks down when validation is separated by publication source.
+## Version and reproducibility
 
-The repository contains the frozen 86-record dataset, publication provenance, leakage-controlled modeling code, publication-aware validation, reviewer-driven benchmark analyses, ablations, manuscript figures, and machine-readable result tables.
+**Authoritative version:** tie-stable nested-safe v2 completed 2 November 2026. Older Round 3 files are historical only; do not use their numerical results to reproduce the accepted manuscript.
 
-## Research question
+* Code: `code/BJNANO_PIML_round4_tie_stable.py`
+* Dataset: `data/Database_86_with_DOI.xlsx`, sheet `Matched_86`
+* Machine-readable outputs: `results/tie_stable_v2/`
+* Dependencies: `requirements.txt`; recorded environment was Python 3.11.0, NumPy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0.
+* Script SHA256: `537cd761bd4ba10a8736d51a4656c59351cbb9dcdaa3f40f8604a7983eb9d2b5`
+* Dataset SHA256: `53d671193760a2a02c0655458068f80b26cfab3680d6d62d66a58381855a7622`
 
-Can low-dimensional, physics-motivated descriptors improve prediction of **Km**, **kcat**, and **Vmax** from sparse literature-derived nanozyme data, and do those gains transfer across independent publication sources?
+## Scope
 
-The final study distinguishes:
+86 complete NanozymeDB kinetic records from 23 publication groups; targets: `Km`, `kcat`, and `Vmax`. Reference model: physics-motivated numerical descriptors (pH, temperature, coarse material proxies and activity-dependent Arrhenius factor) with `ExtraTreesRegressor + RegressorChain`. The method is not physics-constrained and does not infer mechanistic activation energies.
 
-- **within-dataset predictive utility** — shuffled leakage-controlled 5-fold CV;
-- **cross-publication transfer** — 5-fold `GroupKFold` using reconstructed publication/source identifiers.
+## Primary results (log10-target R²)
 
-## Dataset
-
-The frozen analytical cohort contains:
-
-- **86 complete kinetic records**
-- **23 reconstructed publication groups**
-- targets: **Km, kcat, Vmax**
-- experimental descriptors: pH and temperature
-- coarse material descriptors: electronegativity and redox potential
-- publication provenance for source-aware validation
-
-The data were curated from NanozymeDB and the cited source publications. The software is MIT-licensed; the curated dataset is **not relicensed under MIT**.
-
-## Modeling and engineering
-
-The reference model uses **ExtraTreesRegressor + RegressorChain** with the prespecified target order:
-
-`Km → kcat → Vmax`
-
-The pipeline includes train-only target winsorization, median imputation, robust scaling, physics-motivated feature engineering, activity-dependent Arrhenius transformation, publication-aware `GroupKFold`, pooled OOF prediction export, deterministic leakage checks, paired ablations, conventional-model benchmarking, and feature-group ablation.
-
-The former Vmax post-processing clamp is **not used for primary predictions**; it is retained only as a labeled sensitivity diagnostic.
-
-## Final predictive results
-
-| Target | Shuffled 5-fold R² mean ± SD | Publication-grouped pooled OOF R² |
+| Target | Shuffled 5-fold CV mean ± SD | Publication-grouped pooled OOF |
 |---|---:|---:|
-| Km | **0.345 ± 0.363** | **0.074** |
-| kcat | **0.465 ± 0.106** | **−0.014** |
-| Vmax | **0.321 ± 0.116** | **−0.803** |
+| Km | 0.181 ± 0.340 | 0.026 |
+| kcat | 0.480 ± 0.116 | −0.022 |
+| Vmax | 0.331 ± 0.128 | −0.672 |
 
-The central finding is **not** that the model is a deployment-ready screening system. The analysis shows moderate structure within the curated record pool but poor transfer across publication sources.
+A Random Forest with the same physics-motivated input representation achieved shuffled-CV mean R² = 0.185, 0.540 and 0.353 respectively. These results do **not** demonstrate robust cross-publication transfer or deployment-ready nanozyme screening. Do not substitute older Round 3 scores.
 
-## Conventional-model benchmark
+## Reproduction
 
-The final revision compares the reference model against Ridge regression, Random Forest, HistGradientBoosting, and independent-target ExtraTrees using identical outer folds and train-only preprocessing.
+From the repository root:
 
-The proposed ExtraTrees + RegressorChain architecture was **not consistently superior**:
+```bash
+python -m pip install -r requirements.txt
+python code/BJNANO_test_ea_ties.py
+python code/BJNANO_PIML_round4_tie_stable.py --data data/Database_86_with_DOI.xlsx --sheet Matched_86 --out results/independent_repeat
+```
 
-- HistGradientBoosting with physics-motivated features achieved the best shuffled-CV Km score (**R² ≈ 0.381**).
-- Random Forest with the same representation achieved the best shuffled-CV kcat and Vmax scores (**R² ≈ 0.539** and **0.331**).
-- No benchmark model transferred robustly across publications for all three targets.
+Do not add `--skip-cv` when reproducing the full reported study. The program creates a new timestamped output subdirectory, ending with `DONE` after a full successful run. Compare the newly generated CSV results against `results/tie_stable_v2/`. Exact values may depend on matching the recorded environment.
 
-This indicates that the main contribution is better understood as **representation + rigorous validation**, rather than a uniquely superior estimator architecture.
+The workflow uses training-only target winsorization (refit inside each inner Arrhenius CV fold), median feature imputation, robust scaling, five-fold shuffled CV, publication-aware GroupKFold, matched-fold ablations, conventional-model benchmarks and pooled out-of-fold evaluation. The selected Arrhenius scaling parameter uses a deterministic smallest-Ea-within-1e-8 tie rule.
 
-## Feature-group ablation
-
-Keeping the estimator fixed while varying input representation showed that:
-
-- removing **all pH information** reduced shuffled-CV R² by about **0.194 (Km), 0.201 (kcat), and 0.249 (Vmax)**;
-- removing engineered temperature descriptors reduced **Km** R² by about **0.524**, with smaller effects on kcat and Vmax;
-- the two coarse material descriptors added little measurable predictive value;
-- pH- and temperature-related descriptors contain useful within-dataset signal, but these associations do **not** transfer robustly across publications.
-
-The physicochemical interpretation is intentionally narrow: these are **physics-motivated predictive descriptors**, not evidence that the model recovered transferable catalytic mechanisms or activation energetics.
-
-## Repository structure
+## Files in this update kit
 
 ```text
-nanozyme-kinetics-piml/
-├── README.md
-├── LICENSE
-├── requirements.txt
-├── CITATION.cff
-├── code/
-│   ├── PIML_revision_grouped_oof.py
-│   └── PIML_round3_reviewer_analysis_FINAL_CLEAN.py
-├── data/
-│   ├── Database_86_with_DOI.xlsx
-│   └── README.md
-├── results/
-│   ├── README.md
-│   └── final_round3/
-├── figures/
-│   ├── Figure1_ParityPlots.pdf
-│   ├── Figure2_FeatureImportance.pdf
-│   ├── Figure3_Residuals.pdf
-│   └── graphical_abstract_round3.png
-└── supplementary/
-    ├── CV_tables_final_publication_ready.pdf
-    └── Supporting_Information_Round3.pdf
+README.md
+requirements.txt
+code/BJNANO_PIML_round4_tie_stable.py
+code/BJNANO_test_ea_ties.py
+data/Database_86_with_DOI.xlsx
+results/tie_stable_v2/   (original CSV, JSON, PNG and PDF outputs)
 ```
 
-## Reproducing the analysis
+## Data license and provenance
 
-Python 3.10+ is recommended.
+Underlying measurements derive from NanozymeDB and their cited sources. The software in this repository is distributed under its repository's MIT license, but this does **not** relicense the source-derived dataset. Follow the original database and journal requirements for reuse.
 
-```bash
-python -m venv .venv
-pip install -r requirements.txt
-```
+## Historical material
 
-Run the final Round 3 pipeline:
-
-```bash
-python code/PIML_round3_reviewer_analysis_FINAL_CLEAN.py   --data data/Database_86_with_DOI.xlsx   --sheet Matched_86
-```
-
-Each Round 3 execution writes to a fresh timestamped output directory so older runs are not overwritten.
-
-## Reproducibility safeguards
-
-All data-dependent operations are fitted inside training partitions:
-
-- validation/test targets remain unmodified;
-- target winsorization is train-only;
-- imputation and scaling are train-only;
-- Arrhenius-parameter selection is train-only;
-- grouped validation prevents any publication from appearing in both train and validation within an outer fold;
-- every OOF record is predicted exactly once by a model that did not train on that record;
-- reviewer comparisons use identical outer folds within each analysis.
-
-## Main conclusion
-
-**Physics-motivated features capture useful within-dataset associations, but current sparse literature-derived nanozyme data do not support robust cross-publication kinetic prediction.**
-
-## Citation
-
-GitHub can generate a citation from [`CITATION.cff`](CITATION.cff). Once the associated journal article receives a DOI, the metadata can be updated with the final publication record.
-
-## Contact
-
-Maintained by **NanoBioML / Daniel Zhakupov**.
+Earlier `PIML_round3_reviewer_analysis_FINAL_CLEAN.py` and Round 3 results may remain available for transparency. They are **not** authoritative for the accepted manuscript. The previous GitHub README reported superseded shuffled-CV scores and should be replaced with this one.

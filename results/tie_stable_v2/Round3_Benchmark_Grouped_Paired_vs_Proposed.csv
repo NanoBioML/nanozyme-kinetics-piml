@@ -1,0 +1,25 @@
+reference_model,model,target,mean_delta_reference_minus_model_R2,std_delta_reference_minus_model_R2,n_folds
+Proposed_ExtraTrees_RegressorChain_physics,Ridge_base,Km (mM),0.15956014973660484,0.1723492526497951,5
+Proposed_ExtraTrees_RegressorChain_physics,Ridge_base,Kcat (s⁻¹),0.013698051932220578,0.4814318794548354,5
+Proposed_ExtraTrees_RegressorChain_physics,Ridge_base,Vmax (nM s⁻¹),4.336060356324985,11.445067032207179,5
+Proposed_ExtraTrees_RegressorChain_physics,RandomForest_base,Km (mM),0.28549987662896814,0.21307101606746945,5
+Proposed_ExtraTrees_RegressorChain_physics,RandomForest_base,Kcat (s⁻¹),-0.36526631957463634,0.4606562686747225,5
+Proposed_ExtraTrees_RegressorChain_physics,RandomForest_base,Vmax (nM s⁻¹),2.8148065079123907,3.260692332878112,5
+Proposed_ExtraTrees_RegressorChain_physics,HistGradientBoosting_base,Km (mM),-0.020704272327390603,0.7198394462366148,5
+Proposed_ExtraTrees_RegressorChain_physics,HistGradientBoosting_base,Kcat (s⁻¹),0.7817040243450996,1.3519141355581832,5
+Proposed_ExtraTrees_RegressorChain_physics,HistGradientBoosting_base,Vmax (nM s⁻¹),-1.400636086396591,4.006578548869047,5
+Proposed_ExtraTrees_RegressorChain_physics,ExtraTrees_base,Km (mM),0.4973580757375554,0.49709457568934196,5
+Proposed_ExtraTrees_RegressorChain_physics,ExtraTrees_base,Kcat (s⁻¹),-0.2506528557316094,0.42298352104476605,5
+Proposed_ExtraTrees_RegressorChain_physics,ExtraTrees_base,Vmax (nM s⁻¹),2.578582509338331,4.841419691218349,5
+Proposed_ExtraTrees_RegressorChain_physics,Ridge_physics,Km (mM),0.03125436482114256,0.5583894154455156,5
+Proposed_ExtraTrees_RegressorChain_physics,Ridge_physics,Kcat (s⁻¹),0.19530148137258563,0.23440637815515133,5
+Proposed_ExtraTrees_RegressorChain_physics,Ridge_physics,Vmax (nM s⁻¹),6.71396647136973,11.295299205432421,5
+Proposed_ExtraTrees_RegressorChain_physics,RandomForest_physics,Km (mM),-0.21153053013350784,0.3808795435967259,5
+Proposed_ExtraTrees_RegressorChain_physics,RandomForest_physics,Kcat (s⁻¹),-0.07446336683856673,0.15398074489771374,5
+Proposed_ExtraTrees_RegressorChain_physics,RandomForest_physics,Vmax (nM s⁻¹),0.8482487411326598,2.070912882301277,5
+Proposed_ExtraTrees_RegressorChain_physics,HistGradientBoosting_physics,Km (mM),-0.4146740171368372,0.7186821877228411,5
+Proposed_ExtraTrees_RegressorChain_physics,HistGradientBoosting_physics,Kcat (s⁻¹),0.6801018669248021,1.7348113161736447,5
+Proposed_ExtraTrees_RegressorChain_physics,HistGradientBoosting_physics,Vmax (nM s⁻¹),-1.062860416588201,7.012574481741052,5
+Proposed_ExtraTrees_RegressorChain_physics,ExtraTrees_physics_independent,Km (mM),1.3322676295501878e-16,4.3284461991572713e-16,5
+Proposed_ExtraTrees_RegressorChain_physics,ExtraTrees_physics_independent,Kcat (s⁻¹),-0.015819094235238196,0.17835162139902988,5
+Proposed_ExtraTrees_RegressorChain_physics,ExtraTrees_physics_independent,Vmax (nM s⁻¹),0.040878798287694716,0.52218375128717,5

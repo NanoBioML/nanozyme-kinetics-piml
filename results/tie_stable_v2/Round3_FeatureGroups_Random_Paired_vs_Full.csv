@@ -1,0 +1,28 @@
+reference_model,model,target,mean_delta_reference_minus_model_R2,std_delta_reference_minus_model_R2,n_folds
+FG_full_all,FG_conditions_only_raw,Km (mM),0.25552832829991395,0.30540107597254484,5
+FG_full_all,FG_conditions_only_raw,Kcat (s⁻¹),0.1965689894498734,0.08600422014904335,5
+FG_full_all,FG_conditions_only_raw,Vmax (nM s⁻¹),0.20329511772542525,0.0950425669843856,5
+FG_full_all,FG_material_only,Km (mM),0.37323315566011483,0.46794437853247567,5
+FG_full_all,FG_material_only,Kcat (s⁻¹),0.7377668008646832,0.1806398298105793,5
+FG_full_all,FG_material_only,Vmax (nM s⁻¹),0.5148319438103383,0.31714579091204326,5
+FG_full_all,FG_conditions_plus_material_raw,Km (mM),0.3634708050011155,0.4624704111577866,5
+FG_full_all,FG_conditions_plus_material_raw,Kcat (s⁻¹),0.09920546359107311,0.05142365063157868,5
+FG_full_all,FG_conditions_plus_material_raw,Vmax (nM s⁻¹),0.26659683748135177,0.08026658914247885,5
+FG_full_all,FG_pH_family_only,Km (mM),0.2836470809874353,0.3112598439758049,5
+FG_full_all,FG_pH_family_only,Kcat (s⁻¹),0.10854461008123888,0.11038467409344939,5
+FG_full_all,FG_pH_family_only,Vmax (nM s⁻¹),0.07227322471744109,0.19411706249085667,5
+FG_full_all,FG_temperature_family_plus_arrhenius,Km (mM),0.06298483961055826,0.23546092673871669,5
+FG_full_all,FG_temperature_family_plus_arrhenius,Kcat (s⁻¹),0.24604330901331775,0.08490073418845774,5
+FG_full_all,FG_temperature_family_plus_arrhenius,Vmax (nM s⁻¹),0.21806167943155536,0.20055460494853702,5
+FG_full_all,FG_full_no_engineered_pH,Km (mM),0.05214391751169432,0.09163637785941223,5
+FG_full_all,FG_full_no_engineered_pH,Kcat (s⁻¹),0.11288614741956,0.06729110322739836,5
+FG_full_all,FG_full_no_engineered_pH,Vmax (nM s⁻¹),0.08211036894253214,0.07832829376096731,5
+FG_full_all,FG_full_no_all_pH,Km (mM),0.13548270930594258,0.20702365539350434,5
+FG_full_all,FG_full_no_all_pH,Kcat (s⁻¹),0.19822849403265874,0.09624105319674568,5
+FG_full_all,FG_full_no_all_pH,Vmax (nM s⁻¹),0.24232926805610594,0.1377974704615378,5
+FG_full_all,FG_full_no_material,Km (mM),-0.023031774530408212,0.09876908680708606,5
+FG_full_all,FG_full_no_material,Kcat (s⁻¹),0.02657649617168876,0.03752750891029413,5
+FG_full_all,FG_full_no_material,Vmax (nM s⁻¹),-0.01937088241845113,0.23015576426413573,5
+FG_full_all,FG_full_no_engineered_temperature,Km (mM),0.36005726048693504,0.4366835780105107,5
+FG_full_all,FG_full_no_engineered_temperature,Kcat (s⁻¹),0.04440806252836327,0.03997246545185174,5
+FG_full_all,FG_full_no_engineered_temperature,Vmax (nM s⁻¹),0.13331470953264318,0.16088395114055717,5

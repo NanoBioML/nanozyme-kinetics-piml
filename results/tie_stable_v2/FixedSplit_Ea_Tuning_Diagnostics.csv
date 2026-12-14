@@ -1,0 +1,4 @@
+activity,Ea_eV,inner_cv_R2,n_training_records,n_training_groups,inner_cv_kind,inner_cv_splits,used_default_Ea,max_inner_cv_R2,selected_inner_cv_R2,ea_tie_tolerance_abs_R2,near_optimal_ea_eV,n_near_optimal_ea,selection_reason
+catalase,0.7999999999999999,0.013707237282392723,33,,KFold,3,False,0.013707237282392723,0.013707237282392723,1e-08,[0.8],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+peroxidase,0.1,-0.24880785896129956,28,,KFold,3,False,-0.24880785896129956,-0.24880785896129956,1e-08,[0.1],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+unknown,0.4,,7,,,0,True,,,,,,fewer_than_10_training_records

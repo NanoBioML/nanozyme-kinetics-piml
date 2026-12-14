@@ -1,0 +1,16 @@
+comparison,target,n_folds,mean_delta_R2,std_delta_R2
+M3_minus_M1_engineered_representation,Km (mM),5,0.36347080500111567,0.41364611077243507
+M3_minus_M1_engineered_representation,Kcat (s⁻¹),5,0.07784338391556467,0.06054343047173498
+M3_minus_M1_engineered_representation,Vmax (nM s⁻¹),5,0.2444257036004947,0.16173995993463708
+M4_minus_M3_chain,Km (mM),5,-4.4408920985006264e-17,8.881784197001253e-17
+M4_minus_M3_chain,Kcat (s⁻¹),5,-0.00595094683518913,0.03211821265940684
+M4_minus_M3_chain,Vmax (nM s⁻¹),5,0.0024251698762789873,0.05899501242465753
+A1_minus_A0_activity_category,Km (mM),5,0.7978805200295085,0.3469437960538248
+A1_minus_A0_activity_category,Kcat (s⁻¹),5,-0.05367199401534704,0.08984233264198924
+A1_minus_A0_activity_category,Vmax (nM s⁻¹),5,0.1549736609659903,0.17975948432318153
+A2_minus_A0_arrhenius,Km (mM),5,0.3852350565527555,0.4022075888624318
+A2_minus_A0_arrhenius,Kcat (s⁻¹),5,0.0019578917615815207,0.04846605108473582
+A2_minus_A0_arrhenius,Vmax (nM s⁻¹),5,0.1231965071749703,0.12132020213590966
+A3_minus_A1_arrhenius_beyond_activity,Km (mM),5,0.02241265553481342,0.02054437088635557
+A3_minus_A1_arrhenius_beyond_activity,Kcat (s⁻¹),5,-0.008629237847144821,0.013874622936517972
+A3_minus_A1_arrhenius_beyond_activity,Vmax (nM s⁻¹),5,-0.008564386116525458,0.019976576815813215

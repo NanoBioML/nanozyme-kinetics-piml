@@ -1,0 +1,46 @@
+analysis,fold,activity,Ea_eV,inner_cv_R2,n_training_records,n_training_groups,inner_cv_kind,inner_cv_splits,used_default_Ea,max_inner_cv_R2,ea_tie_tolerance_abs_R2,near_optimal_ea_eV,n_near_optimal_ea,selection_reason
+random_5fold_cv,1,catalase,0.8999999999999999,-0.38874284264945896,32,,KFold,3,False,-0.38874284264945896,1e-08,[0.9],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+random_5fold_cv,1,peroxidase,0.9999999999999999,-0.28940045212402365,29,,KFold,3,False,-0.28940045212402343,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+random_5fold_cv,1,unknown,0.4,,7,,,0,True,,,[],,fewer_than_10_training_records
+random_5fold_cv,2,catalase,0.9999999999999999,-0.23851992649803397,35,,KFold,3,False,-0.23851992649803366,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+random_5fold_cv,2,peroxidase,0.8999999999999999,-0.39617337420748977,26,,KFold,3,False,-0.39617337420748977,1e-08,[0.9],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+random_5fold_cv,2,unknown,0.4,,8,,,0,True,,,[],,fewer_than_10_training_records
+random_5fold_cv,3,catalase,0.9999999999999999,0.13743436872338113,31,,KFold,3,False,0.13743436872338122,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+random_5fold_cv,3,peroxidase,0.1,0.0862113376489861,30,,KFold,3,False,0.0862113376489861,1e-08,[0.1],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+random_5fold_cv,3,unknown,0.4,,8,,,0,True,,,[],,fewer_than_10_training_records
+random_5fold_cv,4,catalase,0.9999999999999999,0.2057410725374217,33,,KFold,3,False,0.2057410725374217,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+random_5fold_cv,4,peroxidase,0.9999999999999999,-0.021458139243647773,30,,KFold,3,False,-0.021458139243647773,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+random_5fold_cv,4,unknown,0.4,,6,,,0,True,,,[],,fewer_than_10_training_records
+random_5fold_cv,5,catalase,0.9999999999999999,-0.5056361120123751,37,,KFold,3,False,-0.5056361120123751,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+random_5fold_cv,5,peroxidase,0.9999999999999999,-0.418383132558037,25,,KFold,3,False,-0.41838313255803694,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+random_5fold_cv,5,unknown,0.4,,7,,,0,True,,,[],,fewer_than_10_training_records
+publication_grouped_cv,1,catalase,0.7999999999999999,-6.172087755648355,33,13.0,GroupKFold,3,False,-6.172087755648355,1e-08,[0.8],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+publication_grouped_cv,1,peroxidase,0.8999999999999999,-2.203205254049734,26,13.0,GroupKFold,3,False,-2.203205254049734,1e-08,"[0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",7.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+publication_grouped_cv,1,unknown,0.4,,9,3.0,,0,True,,,[],,fewer_than_10_training_records
+publication_grouped_cv,2,catalase,0.9999999999999999,-13.824336042422521,29,13.0,GroupKFold,3,False,-13.824336042422518,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+publication_grouped_cv,2,peroxidase,0.9999999999999999,-0.3896753066051755,32,14.0,GroupKFold,3,False,-0.3896753066051753,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+publication_grouped_cv,2,unknown,0.4,,8,2.0,,0,True,,,[],,fewer_than_10_training_records
+publication_grouped_cv,3,catalase,0.8999999999999999,-4.423765578258326,37,13.0,GroupKFold,3,False,-4.423765578258326,1e-08,[0.9],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+publication_grouped_cv,3,peroxidase,0.9999999999999999,-5.906201295320191,23,11.0,GroupKFold,3,False,-5.906201295320191,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+publication_grouped_cv,3,unknown,0.4,,9,3.0,,0,True,,,[],,fewer_than_10_training_records
+publication_grouped_cv,4,catalase,0.5,-41.66368428983274,33,12.0,GroupKFold,3,False,-41.66368428983274,1e-08,[0.5],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+publication_grouped_cv,4,peroxidase,0.2,-0.45593337021159813,27,12.0,GroupKFold,3,False,-0.45593337021159813,1e-08,[0.2],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+publication_grouped_cv,4,unknown,0.4,,9,3.0,,0,True,,,[],,fewer_than_10_training_records
+publication_grouped_cv,5,catalase,0.4,-9.351999248215828,36,13.0,GroupKFold,3,False,-9.351999248215828,1e-08,[0.4],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+publication_grouped_cv,5,peroxidase,0.9999999999999999,-0.9675017984876687,32,14.0,GroupKFold,3,False,-0.9675017984876678,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+publication_grouped_cv,5,unknown,0.4,,1,1.0,,0,True,,,[],,fewer_than_10_training_records
+known_activity_only_random_5fold,1,catalase,0.9999999999999999,-0.445388334501934,34,,KFold,3,False,-0.4453883345019331,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+known_activity_only_random_5fold,1,peroxidase,0.9999999999999999,-0.2161231023636998,27,,KFold,3,False,-0.2161231023636998,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+known_activity_only_random_5fold,1,unknown,0.4,,0,,,0,True,,,[],,class_absent_from_training_partition
+known_activity_only_random_5fold,2,catalase,0.9999999999999999,-0.5010995677500597,34,,KFold,3,False,-0.501099567750059,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+known_activity_only_random_5fold,2,peroxidase,0.8999999999999999,-0.07726752252965437,27,,KFold,3,False,-0.07726752252965396,1e-08,"[0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",7.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+known_activity_only_random_5fold,2,unknown,0.4,,0,,,0,True,,,[],,class_absent_from_training_partition
+known_activity_only_random_5fold,3,catalase,0.7,-0.027319475950135213,33,,KFold,3,False,-0.027319475950135137,1e-08,"[0.7, 0.8]",2.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+known_activity_only_random_5fold,3,peroxidase,0.2,-0.2933546029576534,29,,KFold,3,False,-0.2933546029576534,1e-08,[0.2],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+known_activity_only_random_5fold,3,unknown,0.4,,0,,,0,True,,,[],,class_absent_from_training_partition
+known_activity_only_random_5fold,4,catalase,0.7999999999999999,0.26577382622266243,32,,KFold,3,False,0.26577382622266243,1e-08,[0.8],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+known_activity_only_random_5fold,4,peroxidase,0.1,-0.0003133426461703707,30,,KFold,3,False,-0.0003133426461703707,1e-08,[0.1],1.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+known_activity_only_random_5fold,4,unknown,0.4,,0,,,0,True,,,[],,class_absent_from_training_partition
+known_activity_only_random_5fold,5,catalase,0.9999999999999999,0.11000447214017206,35,,KFold,3,False,0.11000447214017221,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+known_activity_only_random_5fold,5,peroxidase,0.9999999999999999,-0.4772154790494351,27,,KFold,3,False,-0.4772154790494351,1e-08,"[1.0, 1.1, 1.2, 1.3, 1.4, 1.5]",6.0,grid_search_lowest_Ea_within_1e-8_of_best_inner_cv_R2
+known_activity_only_random_5fold,5,unknown,0.4,,0,,,0,True,,,[],,class_absent_from_training_partition

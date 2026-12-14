@@ -1,0 +1,76 @@
+comparison,base_model,enhanced_model,fold,target,delta_R2
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,1,Km (mM),0.23087233763628678
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,1,Kcat (s⁻¹),0.0334028082158333
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,1,Vmax (nM s⁻¹),0.526854339062965
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,2,Km (mM),0.5642241594977355
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,2,Kcat (s⁻¹),0.0164580519724683
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,2,Vmax (nM s⁻¹),0.2516930550925305
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,3,Km (mM),1.0692586035525147
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,3,Kcat (s⁻¹),0.12675607235411823
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,3,Vmax (nM s⁻¹),0.10774068075378118
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,4,Km (mM),-0.022724344766416715
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,4,Kcat (s⁻¹),0.04083090627128649
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,4,Vmax (nM s⁻¹),0.2693878312360545
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,5,Km (mM),-0.024276730914541966
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,5,Kcat (s⁻¹),0.171769080764117
+M3_minus_M1_engineered_representation,M1_raw_independent,M3_physics_independent,5,Vmax (nM s⁻¹),0.06645261185714224
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,1,Km (mM),0.0
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,1,Kcat (s⁻¹),-0.006919483066932908
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,1,Vmax (nM s⁻¹),-0.0008981145312603189
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,2,Km (mM),0.0
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,2,Kcat (s⁻¹),0.05153844266322538
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,2,Vmax (nM s⁻¹),-0.05191863655525042
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,3,Km (mM),0.0
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,3,Kcat (s⁻¹),-0.0031511791348560747
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,3,Vmax (nM s⁻¹),-0.012563276313693694
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,4,Km (mM),0.0
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,4,Kcat (s⁻¹),-0.029106519825505606
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,4,Vmax (nM s⁻¹),-0.03731839947218141
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,5,Km (mM),-2.220446049250313e-16
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,5,Kcat (s⁻¹),-0.042115994811876445
+M4_minus_M3_chain,M3_physics_independent,M4_full_physics_chain,5,Vmax (nM s⁻¹),0.11482427625378078
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,1,Km (mM),0.13825656792946162
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,1,Kcat (s⁻¹),-0.06916405868250286
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,1,Vmax (nM s⁻¹),0.22762070721430228
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,2,Km (mM),0.9080299146239137
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,2,Kcat (s⁻¹),-0.06436896838149997
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,2,Vmax (nM s⁻¹),0.1571538139430808
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,3,Km (mM),1.1705475490443495
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,3,Kcat (s⁻¹),0.1172358473534203
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,3,Vmax (nM s⁻¹),-0.1558747327174307
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,4,Km (mM),0.8791367249946347
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,4,Kcat (s⁻¹),-0.13873057288266077
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,4,Vmax (nM s⁻¹),0.1468785710654833
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,5,Km (mM),0.8934318435551829
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,5,Kcat (s⁻¹),-0.11333221748349187
+A1_minus_A0_activity_category,A0_physics_no_arrhenius,A1_physics_plus_activity_category,5,Vmax (nM s⁻¹),0.3990899453245158
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,1,Km (mM),0.19275066017910314
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,1,Kcat (s⁻¹),-0.025298875456087222
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,1,Vmax (nM s⁻¹),0.16481650296199302
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,2,Km (mM),0.6278458184432354
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,2,Kcat (s⁻¹),0.015943482872261328
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,2,Vmax (nM s⁻¹),0.14754095246864174
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,3,Km (mM),1.05739578176152
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,3,Kcat (s⁻¹),0.0871638318423027
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,3,Vmax (nM s⁻¹),-0.10456000321518277
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,4,Km (mM),0.03623928532051712
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,4,Kcat (s⁻¹),-0.012113085704792304
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,4,Vmax (nM s⁻¹),0.14793777224285498
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,5,Km (mM),0.011943737059401549
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,5,Kcat (s⁻¹),-0.055905894745776896
+A2_minus_A0_arrhenius,A0_physics_no_arrhenius,A2_physics_plus_arrhenius,5,Vmax (nM s⁻¹),0.26024731141654456
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,1,Km (mM),0.0060828879255139245
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,1,Kcat (s⁻¹),-0.029060671839144625
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,1,Vmax (nM s⁻¹),-0.005878251352609221
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,2,Km (mM),0.0035774599120446116
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,2,Kcat (s⁻¹),-0.007558710904637667
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,2,Vmax (nM s⁻¹),0.01946095531306724
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,3,Km (mM),0.060556360902605966
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,3,Kcat (s⁻¹),-0.00662967703036188
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,3,Vmax (nM s⁻¹),-0.04310621233369316
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,4,Km (mM),0.017079376317785888
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,4,Kcat (s⁻¹),0.014001880966080238
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,4,Vmax (nM s⁻¹),-0.007700276066147094
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,5,Km (mM),0.024767192616116707
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,5,Kcat (s⁻¹),-0.013899010427660174
+A3_minus_A1_arrhenius_beyond_activity,A1_physics_plus_activity_category,A3_physics_plus_activity_and_arrhenius,5,Vmax (nM s⁻¹),-0.005598146143245053
